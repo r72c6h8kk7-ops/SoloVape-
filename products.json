@@ -16,7 +16,7 @@
             { "name_ru": "Cherry pomegranate pineapple", "name_en": "Cherry pomegranate pineapple", "stock": 11 },
             { "name_ru": "Pine Needles", "name_en": "Pine Needles", "stock": 7 },
             { "name_ru": "Blue razz ice", "name_en": "Blue razz ice", "stock": 3 },
-            { "name_ru": "Pear soda", "name_en": "Pear soda", "stock": 9 },
+            { "name_ru": "Pear soda", "name_en": "Pear soda", "stock": 8 },
             { "name_ru": "Sour strawberry dragonfruit", "name_en": "Sour strawberry dragonfruit", "stock": 3 },
             { "name_ru": "Pomegranate burst", "name_en": "Pomegranate burst", "stock": 5 },
             { "name_ru": "Banana milk", "name_en": "Banana milk", "stock": 5 }
@@ -39,7 +39,7 @@
           "variants": [
             { "name_ru": "Strawberry Kiwi", "name_en": "Strawberry Kiwi", "stock": 4 },
             { "name_ru": "Sour Blackberry Ice", "name_en": "Sour Blackberry Ice", "stock": 8 },
-            { "name_ru": "Cranberry Pineapple", "name_en": "Cranberry Pineapple", "stock": 9 },
+            { "name_ru": "Cranberry Pineapple", "name_en": "Cranberry Pineapple", "stock": 8 },
             { "name_ru": "Nordic Berry", "name_en": "Nordic Berry", "stock": 8 }
           ]
         },
@@ -104,7 +104,6 @@
           "price": "40 €",
           "image": "IMG_3354.jpeg",
           "variants": [
-            { "name_ru": "Dreamy Pink", "name_en": "Dreamy Pink", "stock": 1 },
             { "name_ru": "Silk Brown", "name_en": "Silk Brown", "stock": 1 },
             { "name_ru": "Abyssal Blue", "name_en": "Abyssal Blue", "stock": 1 }
           ]
@@ -132,7 +131,7 @@
           "variants": [
             { "name_ru": "0.6 ohm", "name_en": "0.6 ohm", "stock": 6 },
             { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 12 },
-            { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 10 }
+            { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 9 }
           ]
         }
       ]
@@ -200,7 +199,7 @@
           "image": "IMG_3344.jpeg",
           "variants": [
             { "name_ru": "Blueberry Mint", "name_en": "Blueberry Mint", "stock": 3 },
-            { "name_ru": "Grape Mint", "name_en": "Grape Mint", "stock": 7 },
+            { "name_ru": "Grape Mint", "name_en": "Grape Mint", "stock": 6 },
             { "name_ru": "Mint", "name_en": "Mint", "stock": 3 },
             { "name_ru": "Tung Tung Tung Sahur", "name_en": "Tung Tung Tung Sahur", "stock": 8 },
             { "name_ru": "Ballerina Cappuccino", "name_en": "Ballerina Cappuccino", "stock": 3 },
