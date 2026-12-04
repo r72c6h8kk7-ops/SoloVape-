@@ -95,7 +95,7 @@
           "variants": [
             { "name_ru": "Lavender purple", "name_en": "Lavender purple", "stock": 1 },
             { "name_ru": "Coral red", "name_en": "Coral red", "stock": 5 },
-            { "name_ru": "Blue silk", "name_en": "Blue silk", "stock": 3 }
+            { "name_ru": "Blue silk", "name_en": "Blue silk", "stock": 2 }
           ]
         },
         {
@@ -181,11 +181,11 @@
           "price": "20 €",
           "image": "IMG_3343.jpeg",
           "variants": [
-            { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 10 },
+            { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
             { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 8 },
             { "name_ru": "Peach Ice", "name_en": "Peach Ice", "stock": 2 },
             { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 1 },
-            { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 9 },
+            { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock":  },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
             { "name_ru": "Ocean Mint", "name_en": "Ocean Mint", "stock": 5 },
             { "name_ru": "Lemon Sherbet", "name_en": "Lemon Sherbet", "stock": 7 }
