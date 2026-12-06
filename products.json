@@ -128,7 +128,7 @@
           "image": "IMG_3347.jpeg",
           "variants": [
             { "name_ru": "0.6 ohm", "name_en": "0.6 ohm", "stock": 5 },
-            { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 10 },
+            { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 9 },
             { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 8 }
           ]
         }
@@ -182,7 +182,6 @@
             { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
             { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 7 },
             { "name_ru": "Peach Ice", "name_en": "Peach Ice", "stock": 2 },
-            { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 1 },
             { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 0 },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
             { "name_ru": "Ocean Mint", "name_en": "Ocean Mint", "stock": 5 },
