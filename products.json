@@ -149,15 +149,6 @@
           ]
         },
         {
-          "name_ru": "OXVA Xlim 3 Ultra",
-          "name_en": "OXVA Xlim 3 Ultra",
-          "price": "40 €",
-          "image": "IMG_3730.jpeg",
-          "variants": [
-            { "name_ru": "Mint Green", "name_en": "Mint Green", "stock": 1 }
-          ]
-        },
-        {
           "name_ru": "OXVA Xlim Cartridges (3 pcs)",
           "name_en": "OXVA Xlim Cartridges (3 pcs)",
           "price": "18 €",
@@ -180,7 +171,7 @@
           "image": "IMG_3343.jpeg",
           "variants": [
             { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
-            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 7 },
+            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 6 },
             { "name_ru": "Peach Ice", "name_en": "Peach Ice", "stock": 1 },
             { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 5 },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
