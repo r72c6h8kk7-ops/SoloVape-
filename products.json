@@ -144,8 +144,7 @@
           "price": "35 €",
           "image": "IMG_3729.jpeg",
           "variants": [
-            { "name_ru": "Black Leather", "name_en": "Black Leather", "stock": 1 },
-            { "name_ru": "Space Red", "name_en": "Space Red", "stock": 1 }
+            { "name_ru": "Black Leather", "name_en": "Black Leather", "stock": 1 }
           ]
         },
         {
