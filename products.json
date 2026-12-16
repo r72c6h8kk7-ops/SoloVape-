@@ -128,7 +128,7 @@
           "image": "IMG_3347.jpeg",
           "variants": [
             { "name_ru": "0.6 ohm", "name_en": "0.6 ohm", "stock": 1 },
-            { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 7 },
+            { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 6 },
             { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 8 }
           ]
         }
@@ -170,17 +170,18 @@
           "image": "IMG_3343.jpeg",
           "variants": [
             { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
-            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 5 },
+            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 4 },
             { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 5 },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
-            { "name_ru": "Ocean Mint", "name_en": "Ocean Mint", "stock": 3 },
+            { "name_ru": "Ocean Mint", "name_en": "Ocean Mint", "stock": 2 },
             { "name_ru": "Lemon Sherbet", "name_en": "Lemon Sherbet", "stock": 6 },
             { "name_ru": "Grape", "name_en": "Grape", "stock": 10 },
             { "name_ru": "Grape Cherry", "name_en": "Grape Cherry", "stock": 11 },
             { "name_ru": "Pineapple Ice", "name_en": "Pineapple Ice", "stock": 10 },
             { "name_ru": "Spearmint", "name_en": "Spearmint", "stock": 10 },
-            { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 15 },
+            { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 14 },
             { "name_ru": "Strawberry Ice", "name_en": "Strawberry Ice", "stock": 10 },
+            { "name_ru": "Elf Bull", "name_en": "Elf Bull", "stock": 1 },
             { "name_ru": "Strawberry Watermelon", "name_en": "Strawberry Watermelon", "stock": 10 }
           ]
         },
