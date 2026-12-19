@@ -128,7 +128,7 @@
           "image": "IMG_3347.jpeg",
           "variants": [
             { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 6 },
-            { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 8 }
+            { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 7 }
           ]
         }
       ]
@@ -180,7 +180,7 @@
             { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 12 },
             { "name_ru": "Strawberry Ice", "name_en": "Strawberry Ice", "stock": 10 },
             { "name_ru": "Elf Bull", "name_en": "Elf Bull", "stock": 1 },
-            { "name_ru": "Strawberry Watermelon", "name_en": "Strawberry Watermelon", "stock": 10 }
+            { "name_ru": "Strawberry Watermelon", "name_en": "Strawberry Watermelon", "stock": 9 }
           ]
         },
         {
