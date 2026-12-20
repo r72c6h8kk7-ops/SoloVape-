@@ -128,7 +128,7 @@
           "image": "IMG_3347.jpeg",
           "variants": [
             { "name_ru": "0.4 ohm", "name_en": "0.4 ohm", "stock": 6 },
-            { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 7 }
+            { "name_ru": "0.8 ohm", "name_en": "0.8 ohm", "stock": 6 }
           ]
         }
       ]
