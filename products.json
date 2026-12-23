@@ -168,7 +168,7 @@
           "image": "IMG_3343.jpeg",
           "variants": [
             { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
-            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 4 },
+            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 3 },
             { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 4 },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
             { "name_ru": "Lemon Sherbet", "name_en": "Lemon Sherbet", "stock": 6 },
