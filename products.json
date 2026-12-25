@@ -98,15 +98,6 @@
           ]
         },
         {
-          "name_ru": "Vaporesso XROS 6",
-          "name_en": "Vaporesso XROS 6",
-          "price": "40 €",
-          "image": "IMG_3354.jpeg",
-          "variants": [
-            { "name_ru": "Silk Brown", "name_en": "Silk Brown", "stock": 1 }
-          ]
-        },
-        {
           "name_ru": "Vaporesso XROS 6 MINI",
           "name_en": "Vaporesso XROS 6 MINI",
           "price": "35 €",
@@ -197,7 +188,7 @@
             { "name_ru": "Forest Mix", "name_en": "Forest Mix", "stock": 4 },
             { "name_ru": "Triple Raspberry", "name_en": "Triple Raspberry", "stock": 8 },
             { "name_ru": "Compote", "name_en": "Compote", "stock": 5 },
-            { "name_ru": "Grape Blackberry", "name_en": "Grape Blackberry", "stock": 4 }
+            { "name_ru": "Grape Blackberry", "name_en": "Grape Blackberry", "stock": 3 }
           ]
         }
       ]
