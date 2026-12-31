@@ -202,8 +202,7 @@
           "price": "10 €",
           "image": "IMG_3345.jpeg",
           "variants": [
-            { "name_ru": "Icespear mint", "name_en": "Icespear mint", "stock": 1 },
-            { "name_ru": "Pineapple", "name_en": "Pineapple", "stock": 2 },
+            { "name_ru": "Pineapple", "name_en": "Pineapple", "stock": 1 },
             { "name_ru": "Banana hit", "name_en": "Banana hit", "stock": 1 }
           ]
         }
