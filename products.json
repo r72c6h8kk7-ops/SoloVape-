@@ -104,7 +104,6 @@
           "variants": [
             { "name_ru": "Brown", "name_en": "Brown", "stock": 1 },
             { "name_ru": "Titanium Silver", "name_en": "Titanium Silver", "stock": 1 },
-            { "name_ru": "Plume Pink", "name_en": "Plume Pink", "stock": 1 },
             { "name_ru": "Jelly Green", "name_en": "Jelly Green", "stock": 1 },
             { "name_ru": "Jelly Orange", "name_en": "Jelly Orange", "stock": 1 }
           ]
@@ -157,7 +156,7 @@
           "image": "IMG_3343.jpeg",
           "variants": [
             { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
-            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 3 },
+            { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 2 },
             { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 4 },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
             { "name_ru": "Lemon Sherbet", "name_en": "Lemon Sherbet", "stock": 6 },
@@ -184,7 +183,7 @@
             { "name_ru": "Sangria", "name_en": "Sangria", "stock": 9 },
             { "name_ru": "Vitamin", "name_en": "Vitamin", "stock": 9 },
             { "name_ru": "Bubblegum", "name_en": "Bubblegum", "stock": 1 },
-            { "name_ru": "Forest Mix", "name_en": "Forest Mix", "stock": 4 },
+            { "name_ru": "Forest Mix", "name_en": "Forest Mix", "stock": 3 },
             { "name_ru": "Triple Raspberry", "name_en": "Triple Raspberry", "stock": 8 },
             { "name_ru": "Compote", "name_en": "Compote", "stock": 5 },
             { "name_ru": "Grape Blackberry", "name_en": "Grape Blackberry", "stock": 3 }
