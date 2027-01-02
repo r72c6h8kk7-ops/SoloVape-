@@ -155,7 +155,7 @@
           "price": "20 €",
           "image": "IMG_3343.jpeg",
           "variants": [
-            { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 9 },
+            { "name_ru": "Apple Pear", "name_en": "Apple Pear", "stock": 8 },
             { "name_ru": "Jasmine Raspberry", "name_en": "Jasmine Raspberry", "stock": 2 },
             { "name_ru": "Very Menthol", "name_en": "Very Menthol", "stock": 4 },
             { "name_ru": "Blackcurrant Aniseed", "name_en": "Blackcurrant Aniseed", "stock": 10 },
@@ -164,7 +164,7 @@
             { "name_ru": "Grape Cherry", "name_en": "Grape Cherry", "stock": 11 },
             { "name_ru": "Pineapple Ice", "name_en": "Pineapple Ice", "stock": 8 },
             { "name_ru": "Spearmint", "name_en": "Spearmint", "stock": 9 },
-            { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 12 },
+            { "name_ru": "Strawberry Banana", "name_en": "Strawberry Banana", "stock": 11 },
             { "name_ru": "Strawberry Ice", "name_en": "Strawberry Ice", "stock": 10 },
             { "name_ru": "Strawberry Watermelon", "name_en": "Strawberry Watermelon", "stock": 8 }
           ]
